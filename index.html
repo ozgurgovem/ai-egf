@@ -1,1 +1,19 @@
-<!DOCTYPE html><html lang="en"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta http-equiv="refresh" content="0;url=/en/"><title>AI-EGF · Open Engineering Journal</title></head> <body>  <a href="/en/">English</a> <a href="/tr/" lang="tr">Türkçe</a> </body></html>
+<!DOCTYPE html><html lang="en"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><noscript><meta http-equiv="refresh" content="0;url=/en/"></noscript><title>AI-EGF · Open Engineering Journal</title><script>(function(){const homeHref = "/en/";
+const introHref = "/intro/?autogo=1";
+
+      (() => {
+        const key = 'ai-egf-intro-seen-v1';
+        try {
+          if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+            window.location.replace(homeHref);
+          } else if (window.localStorage.getItem(key) === '1') {
+            window.location.replace(homeHref);
+          } else {
+            window.localStorage.setItem(key, '1');
+            window.location.replace(introHref);
+          }
+        } catch {
+          window.location.replace(homeHref);
+        }
+      })();
+    })();</script></head> <body>  <a href="/en/">English</a> <a href="/tr/" lang="tr">Türkçe</a> </body></html>
