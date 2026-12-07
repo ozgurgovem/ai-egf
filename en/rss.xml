@@ -7,6 +7,13 @@
   <language>en</language>
   <atom:link href="https://ai-egf.org/en/rss.xml" rel="self" type="application/rss+xml" />
   <item>
+    <title>From a Vision to a Plan</title>
+    <description>After pausing ADA, we turned an engineering vision into a concept and a plan for how people and AI agents could work together.</description>
+    <link>https://ai-egf.org/en/journal/#chapter-i-2026-12-08</link>
+    <guid isPermaLink="false">AI-EGF-2026-12-08-01</guid>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+  </item>
+  <item>
     <title>The Birth of a Publication Assistant</title>
     <description>Our first LinkedIn launch revealed a recurring editorial job. We turned its corrections into three reusable skills, tested them in simulated scenarios, and shared the generalized versions under the MIT License.</description>
     <link>https://ai-egf.org/en/journal/#decision-2026-12-06</link>
