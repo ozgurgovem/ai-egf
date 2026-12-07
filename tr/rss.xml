@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>AI-EGF Açık Mühendislik Günlüğü</title>
+  <description>AI-EGF’nin mühendislik kararları, kanıtları ve öğrendiği derslere ilişkin tarihli kayıtlar.</description>
+  <link>https://ai-egf.org/tr/journal/</link>
+  <language>tr</language>
+  <atom:link href="https://ai-egf.org/tr/rss.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>Bir Yayın Botunun Doğuşu</title>
+    <description>İlk LinkedIn duyurumuz, tekrar edecek bir editoryal işi ortaya çıkardı. Düzeltmeleri üç yeniden kullanılabilir beceriye dönüştürdük, kurgusal senaryolarda sınadık ve genelleştirilmiş sürümleri MIT lisansıyla paylaştık.</description>
+    <link>https://ai-egf.org/tr/journal/#decision-2026-12-06</link>
+    <guid isPermaLink="false">AI-EGF-2026-12-06-01</guid>
+    <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>Bir AI&apos;nın PASS Demesi Yeterli mi?</title>
+    <description>Uygulayıcı derlemeyi başarıyla tamamladığını raporladı. Bağımsız incelemede ise tam derleme kontrolü açık kaldı. Başarılı bir test raporu ile mühendislik kabulü arasındaki farkı kendi web sitemizi geliştirirken gördük.</description>
+    <link>https://ai-egf.org/tr/journal/#verification-2026-12-05</link>
+    <guid isPermaLink="false">AI-EGF-2026-12-05-01</guid>
+    <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>Gerçekten Aynı Dosyaya mı Bakıyoruz?</title>
+    <description>Bir tasarım paketinin bağımsız inceleyiciye ulaştırılması sırasında beklemediğimiz bir erişim problemiyle karşılaştık. Dosya teslimatı, revizyon kontrolü ve otomasyon hakkında yeni bir mühendislik dersi çıkardık.</description>
+    <link>https://ai-egf.org/tr/journal/#lesson-learned-2026-12-05</link>
+    <guid isPermaLink="false">AI-EGF-2026-12-05-02</guid>
+    <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>ADA&apos;dan Engineering Knowledge Management&apos;a</title>
+    <description>Yapay zeka mühendislik araştırma uzmanımız ADA&apos;nın geliştirmesini duraklatmaya karar verdik. Yeni önceliğimiz, mühendislik faaliyetlerimiz sırasında öğrendiklerimizi koruyabileceğimiz ve yeniden kullanabileceğimiz bir sistem kurmak.</description>
+    <link>https://ai-egf.org/tr/journal/#decision-2026-12-04</link>
+    <guid isPermaLink="false">AI-EGF-2026-12-04-01</guid>
+    <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+  </item>
+</channel>
+</rss>

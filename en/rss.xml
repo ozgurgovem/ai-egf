@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>AI-EGF Open Engineering Journal</title>
+  <description>Dated AI-EGF engineering decisions, evidence, and lessons learned.</description>
+  <link>https://ai-egf.org/en/journal/</link>
+  <language>en</language>
+  <atom:link href="https://ai-egf.org/en/rss.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>The Birth of a Publication Assistant</title>
+    <description>Our first LinkedIn launch revealed a recurring editorial job. We turned its corrections into three reusable skills, tested them in simulated scenarios, and shared the generalized versions under the MIT License.</description>
+    <link>https://ai-egf.org/en/journal/#decision-2026-12-06</link>
+    <guid isPermaLink="false">AI-EGF-2026-12-06-01</guid>
+    <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>Is an AI&apos;s PASS Enough?</title>
+    <description>The implementer reported a successful build. Full build verification remained open in the independent review. Developing our own website brought the distinction between a successful test report and engineering acceptance into focus.</description>
+    <link>https://ai-egf.org/en/journal/#verification-2026-12-05</link>
+    <guid isPermaLink="false">AI-EGF-2026-12-05-01</guid>
+    <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>Are We Really Looking at the Same File?</title>
+    <description>We encountered an unexpected access problem while delivering a design package to an independent reviewer. It gave us a new engineering lesson about artifact delivery, revision control, and automation.</description>
+    <link>https://ai-egf.org/en/journal/#lesson-learned-2026-12-05</link>
+    <guid isPermaLink="false">AI-EGF-2026-12-05-02</guid>
+    <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>From ADA to Engineering Knowledge Management</title>
+    <description>We decided to pause the development of ADA, our AI engineering research specialist. Our new priority is building a system that allows us to retain and reuse what we learn through engineering work.</description>
+    <link>https://ai-egf.org/en/journal/#decision-2026-12-04</link>
+    <guid isPermaLink="false">AI-EGF-2026-12-04-01</guid>
+    <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+  </item>
+</channel>
+</rss>
