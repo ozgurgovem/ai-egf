@@ -7,6 +7,13 @@
   <language>en</language>
   <atom:link href="https://ai-egf.org/en/rss.xml" rel="self" type="application/rss+xml" />
   <item>
+    <title>Chapter II — Taking a Look in the Mirror</title>
+    <description>Focus on real problems and base improvement activities on evidence rather than assumptions.</description>
+    <link>https://ai-egf.org/en/journal/#chapter-ii-2026-12-13</link>
+    <guid isPermaLink="false">AI-EGF-2026-12-13-01</guid>
+    <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
+  </item>
+  <item>
     <title>From a Vision to a Plan</title>
     <description>After pausing ADA, we turned an engineering vision into a concept and a plan for how people and AI agents could work together.</description>
     <link>https://ai-egf.org/en/journal/#chapter-i-2026-12-08</link>

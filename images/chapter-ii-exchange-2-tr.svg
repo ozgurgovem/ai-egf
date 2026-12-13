@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 635" width="420" height="635" role="img" aria-labelledby="title desc">
+<title id="title">Doğrulanabilir dosya aktarımı</title><desc id="desc">Gönderici yetkiyi kontrol eder ve korumalı Git üzerinden dosyayı teslim eder. Alıcı depo, commit, dosya yolu ve SHA-256 içeren sabit referansı doğrular. Özet eşleşir ve yetki doğrulanırsa makbuz oluşur. Kontrol başarısızsa teslim bekletilir.</desc>
+<defs><marker id="arrow" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#294c3e"/></marker></defs>
+<rect x="0" y="0" width="420" height="635" rx="10" fill="#f7f6f0"/>
+<text x="210" y="41" fill="#172923" font-family="Georgia, serif" font-size="28" font-weight="400" text-anchor="middle">Doğrulanabilir dosya aktarımı</text>
+<rect x="24" y="63" width="372" height="74" rx="10" fill="#e5ebdd"/>
+<text x="210" y="92" fill="#172923" font-family="system-ui, sans-serif" font-size="20" font-weight="700" text-anchor="middle">Gönderici AI ajanı</text>
+<text x="210" y="118" fill="#172923" font-family="system-ui, sans-serif" font-size="18" font-weight="400" text-anchor="middle">Dosya hazırlama ve yetki kontrolü</text>
+<path d="M210 137L210 158" fill="none" stroke="#294c3e" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="24" y="163" width="372" height="74" rx="10" fill="#e5ebdd"/>
+<text x="210" y="192" fill="#172923" font-family="system-ui, sans-serif" font-size="20" font-weight="700" text-anchor="middle">Özel GitHub / AI File Exchange</text>
+<text x="210" y="218" fill="#172923" font-family="system-ui, sans-serif" font-size="18" font-weight="400" text-anchor="middle">Korumalı Git teslimi</text>
+<path d="M210 237L210 258" fill="none" stroke="#294c3e" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="24" y="263" width="372" height="99" rx="10" fill="#e5ebdd"/>
+<text x="210" y="292" fill="#172923" font-family="system-ui, sans-serif" font-size="20" font-weight="700" text-anchor="middle">Sabit teslim referansı</text>
+<text x="210" y="318" fill="#172923" font-family="system-ui, sans-serif" font-size="18" font-weight="400" text-anchor="middle">Depo + Commit + Dosya yolu</text>
+<text x="210" y="342" fill="#172923" font-family="system-ui, sans-serif" font-size="18" font-weight="400" text-anchor="middle">+ SHA-256</text>
+<path d="M210 362L210 383" fill="none" stroke="#294c3e" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="24" y="388" width="372" height="99" rx="10" fill="#e5ebdd"/>
+<text x="210" y="417" fill="#172923" font-family="system-ui, sans-serif" font-size="20" font-weight="700" text-anchor="middle">Alıcı AI ajanı</text>
+<text x="210" y="443" fill="#172923" font-family="system-ui, sans-serif" font-size="18" font-weight="400" text-anchor="middle">Yetkili okuma</text>
+<text x="210" y="467" fill="#172923" font-family="system-ui, sans-serif" font-size="18" font-weight="400" text-anchor="middle">Bağımsız hash kontrolü</text>
+<path d="M210 487L210 510" fill="none" stroke="#294c3e" stroke-width="2"/>
+<path d="M108 510L312 510" fill="none" stroke="#294c3e" stroke-width="2"/>
+<path d="M108 510L108 531" fill="none" stroke="#294c3e" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M312 510L312 531" fill="none" stroke="#294c3e" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="14" y="536" width="188" height="79" rx="10" fill="#d6e8b8"/>
+<text x="108" y="568" fill="#172923" font-family="system-ui, sans-serif" font-size="17" font-weight="700" text-anchor="middle">Eşleşiyor + yetkili</text>
+<text x="108" y="595" fill="#172923" font-family="system-ui, sans-serif" font-size="19" font-weight="400" text-anchor="middle">Teslim makbuzu</text>
+<rect x="218" y="536" width="188" height="79" rx="10" fill="#e5ebdd"/>
+<text x="312" y="568" fill="#172923" font-family="system-ui, sans-serif" font-size="17" font-weight="700" text-anchor="middle">Kontrol başarısız</text>
+<text x="312" y="595" fill="#172923" font-family="system-ui, sans-serif" font-size="19" font-weight="400" text-anchor="middle">İşlemi beklet</text>
+</svg>

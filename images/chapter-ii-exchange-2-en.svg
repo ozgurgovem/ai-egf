@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 635" width="420" height="635" role="img" aria-labelledby="title desc">
+<title id="title">Verifiable file exchange</title><desc id="desc">The sender checks permissions, then delivers through protected Git. The recipient uses the fixed repository, commit, file path and SHA-256 reference. A matching hash and verified authorization produce a receipt. A failed check puts delivery on hold.</desc>
+<defs><marker id="arrow" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#294c3e"/></marker></defs>
+<rect x="0" y="0" width="420" height="635" rx="10" fill="#f7f6f0"/>
+<text x="210" y="41" fill="#172923" font-family="Georgia, serif" font-size="28" font-weight="400" text-anchor="middle">Verifiable file exchange</text>
+<rect x="24" y="63" width="372" height="74" rx="10" fill="#e5ebdd"/>
+<text x="210" y="92" fill="#172923" font-family="system-ui, sans-serif" font-size="20" font-weight="700" text-anchor="middle">Sending AI agent</text>
+<text x="210" y="118" fill="#172923" font-family="system-ui, sans-serif" font-size="18" font-weight="400" text-anchor="middle">Prepare file and check permissions</text>
+<path d="M210 137L210 158" fill="none" stroke="#294c3e" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="24" y="163" width="372" height="74" rx="10" fill="#e5ebdd"/>
+<text x="210" y="192" fill="#172923" font-family="system-ui, sans-serif" font-size="20" font-weight="700" text-anchor="middle">Private GitHub / AI File Exchange</text>
+<text x="210" y="218" fill="#172923" font-family="system-ui, sans-serif" font-size="18" font-weight="400" text-anchor="middle">Protected Git delivery</text>
+<path d="M210 237L210 258" fill="none" stroke="#294c3e" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="24" y="263" width="372" height="99" rx="10" fill="#e5ebdd"/>
+<text x="210" y="292" fill="#172923" font-family="system-ui, sans-serif" font-size="20" font-weight="700" text-anchor="middle">Fixed delivery reference</text>
+<text x="210" y="318" fill="#172923" font-family="system-ui, sans-serif" font-size="18" font-weight="400" text-anchor="middle">Repository + Commit + File path</text>
+<text x="210" y="342" fill="#172923" font-family="system-ui, sans-serif" font-size="18" font-weight="400" text-anchor="middle">+ SHA-256</text>
+<path d="M210 362L210 383" fill="none" stroke="#294c3e" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="24" y="388" width="372" height="99" rx="10" fill="#e5ebdd"/>
+<text x="210" y="417" fill="#172923" font-family="system-ui, sans-serif" font-size="20" font-weight="700" text-anchor="middle">Receiving AI agent</text>
+<text x="210" y="443" fill="#172923" font-family="system-ui, sans-serif" font-size="18" font-weight="400" text-anchor="middle">Authorized retrieval</text>
+<text x="210" y="467" fill="#172923" font-family="system-ui, sans-serif" font-size="18" font-weight="400" text-anchor="middle">Independent hash check</text>
+<path d="M210 487L210 510" fill="none" stroke="#294c3e" stroke-width="2"/>
+<path d="M108 510L312 510" fill="none" stroke="#294c3e" stroke-width="2"/>
+<path d="M108 510L108 531" fill="none" stroke="#294c3e" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M312 510L312 531" fill="none" stroke="#294c3e" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="14" y="536" width="188" height="79" rx="10" fill="#d6e8b8"/>
+<text x="108" y="568" fill="#172923" font-family="system-ui, sans-serif" font-size="17" font-weight="700" text-anchor="middle">Matches + authorized</text>
+<text x="108" y="595" fill="#172923" font-family="system-ui, sans-serif" font-size="19" font-weight="400" text-anchor="middle">Delivery receipt</text>
+<rect x="218" y="536" width="188" height="79" rx="10" fill="#e5ebdd"/>
+<text x="312" y="568" fill="#172923" font-family="system-ui, sans-serif" font-size="17" font-weight="700" text-anchor="middle">Check fails</text>
+<text x="312" y="595" fill="#172923" font-family="system-ui, sans-serif" font-size="19" font-weight="400" text-anchor="middle">Hold</text>
+</svg>

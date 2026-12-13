@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 848" width="420" height="848" role="img" aria-labelledby="title desc">
+<title id="title">From human file relay to a shared workspace</title><desc id="desc">Before: two AI agents rely on the Founder to download and upload a file. Target: an authorized sender and recipient exchange it through a private GitHub repository, with the Founder responsible for decisions and approval.</desc>
+<defs><marker id="arrow" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#294c3e"/></marker></defs>
+<rect x="0" y="0" width="420" height="848" rx="10" fill="#f7f6f0"/>
+<text x="210" y="36" fill="#172923" font-family="Georgia, serif" font-size="25" font-weight="400" text-anchor="middle">From human file relay</text>
+<text x="210" y="66" fill="#172923" font-family="Georgia, serif" font-size="25" font-weight="400" text-anchor="middle">to a shared workspace</text>
+<text x="210" y="112" fill="#172923" font-family="system-ui, sans-serif" font-size="20" font-weight="700" text-anchor="middle">BEFORE — Human file relay</text>
+<rect x="48" y="128" width="324" height="44" rx="10" fill="#e5ebdd"/>
+<text x="210" y="157" fill="#172923" font-family="system-ui, sans-serif" font-size="21" font-weight="600" text-anchor="middle">AI Agent A</text>
+<rect x="48" y="214" width="324" height="44" rx="10" fill="#e5ebdd"/>
+<text x="210" y="243" fill="#172923" font-family="system-ui, sans-serif" font-size="21" font-weight="600" text-anchor="middle">Founder</text>
+<rect x="48" y="300" width="324" height="44" rx="10" fill="#e5ebdd"/>
+<text x="210" y="329" fill="#172923" font-family="system-ui, sans-serif" font-size="21" font-weight="600" text-anchor="middle">AI Agent B</text>
+<path d="M210 172L210 207" fill="none" stroke="#294c3e" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="266" y="198" fill="#172923" font-family="system-ui, sans-serif" font-size="18" font-weight="400" text-anchor="middle">Download</text>
+<path d="M210 258L210 293" fill="none" stroke="#294c3e" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="266" y="284" fill="#172923" font-family="system-ui, sans-serif" font-size="18" font-weight="400" text-anchor="middle">Upload</text>
+<text x="210" y="372" fill="#172923" font-family="system-ui, sans-serif" font-size="19" font-weight="400" text-anchor="middle">Manual work · Repetition</text>
+<text x="210" y="398" fill="#172923" font-family="system-ui, sans-serif" font-size="19" font-weight="400" text-anchor="middle">Version confusion</text>
+<path d="M30 420L390 420" fill="none" stroke="#294c3e" stroke-width="2"/>
+<text x="210" y="457" fill="#172923" font-family="system-ui, sans-serif" font-size="20" font-weight="700" text-anchor="middle">TARGET — People make decisions</text>
+<rect x="76" y="473" width="268" height="47" rx="10" fill="#d6e8b8"/>
+<text x="210" y="504" fill="#172923" font-family="system-ui, sans-serif" font-size="21" font-weight="600" text-anchor="middle">Founder</text>
+<path d="M210 520L210 620" fill="none" stroke="#294c3e" stroke-width="2" stroke-dasharray="5 5"/>
+<text x="289" y="548" fill="#172923" font-family="system-ui, sans-serif" font-size="17" font-weight="400" text-anchor="middle">Decision / approval</text>
+<rect x="30" y="568" width="170" height="45" rx="10" fill="#e5ebdd"/>
+<text x="115" y="597" fill="#172923" font-family="system-ui, sans-serif" font-size="18" font-weight="600" text-anchor="middle">Authorized sender</text>
+<path d="M115 613L115 629" fill="none" stroke="#294c3e" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="30" y="634" width="360" height="68" rx="10" fill="#294c3e"/>
+<text x="210" y="661" fill="#f7f6f0" font-family="system-ui, sans-serif" font-size="20" font-weight="600" text-anchor="middle">Private GitHub</text>
+<text x="210" y="686" fill="#f7f6f0" font-family="system-ui, sans-serif" font-size="20" font-weight="400" text-anchor="middle">AI File Exchange</text>
+<path d="M305 702L305 719" fill="none" stroke="#294c3e" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="220" y="724" width="170" height="45" rx="10" fill="#e5ebdd"/>
+<text x="305" y="753" fill="#172923" font-family="system-ui, sans-serif" font-size="18" font-weight="600" text-anchor="middle">Authorized recipient</text>
+<text x="210" y="804" fill="#172923" font-family="system-ui, sans-serif" font-size="18" font-weight="400" text-anchor="middle">Shared source · Authorized access</text>
+<text x="210" y="828" fill="#172923" font-family="system-ui, sans-serif" font-size="18" font-weight="400" text-anchor="middle">Verification</text>
+</svg>
