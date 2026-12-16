@@ -7,6 +7,13 @@
   <language>tr</language>
   <atom:link href="https://ai-egf.org/tr/rss.xml" rel="self" type="application/rss+xml" />
   <item>
+    <title>Biraz Daha Az Konuşabilir miyiz?</title>
+    <description>Sesli harf çıkarma deneyi, Türkçe ve İngilizce token ölçümü ve seçici bilgi yükleme araştırması.</description>
+    <link>https://ai-egf.org/tr/journal/#token-research-2026-12-16</link>
+    <guid isPermaLink="false">AI-EGF-2026-12-16-01</guid>
+    <pubDate>Wed, 16 Dec 2026 16:00:00 GMT</pubDate>
+  </item>
+  <item>
     <title>Bölüm II — Önce Kendimizle Yüzleşelim</title>
     <description>Gerçek problemlere odaklanmak ve iyileştirme çalışmalarını varsayımlar yerine kanıtlara dayandırmak.</description>
     <link>https://ai-egf.org/tr/journal/#chapter-ii-2026-12-13</link>
