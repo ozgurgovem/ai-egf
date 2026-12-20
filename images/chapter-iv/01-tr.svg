@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" lang="tr" xml:lang="tr" width="480" height="874" viewBox="0 0 480 874" role="img" aria-labelledby="title desc">
+<title id="title">Patron da Kurallara Uyacak</title>
+<desc id="desc">Kurucu, baş mimar, uygulayıcı ve bağımsız doğrulayıcı aynı standartlara bağlıdır. Çelişen taleplerde işlem bekletilir.</desc>
+<rect width="480" height="874" fill="#f7f6f0"/>
+<defs>
+<style>.f0,.f1{font-family:Arial,Helvetica,sans-serif}.f2,.f3{font-family:Georgia,serif}.f1,.f3{font-weight:700}</style>
+<marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#294c3e"/></marker>
+</defs>
+<rect x="0" y="0" width="480" height="138" rx="0" fill="#172923" stroke="none" stroke-width="1.4"/>
+<text x="24" y="32" class="f1" font-size="15.00" text-anchor="start" fill="#d6e8b8" letter-spacing="1.8">AI-EGF   /   ŞEKİL 01</text>
+<text x="23" y="78" class="f2" font-size="30.00" text-anchor="start" fill="#f7f6f0" letter-spacing="0">Patron da Kurallara</text>
+<text x="23" y="114" class="f2" font-size="30.00" text-anchor="start" fill="#f7f6f0" letter-spacing="0">Uyacak</text>
+<g transform="translate(392 44)" aria-hidden="true">
+<rect x="2" y="2" width="60" height="60" rx="10" fill="none" stroke="#d6e8b8" stroke-width="2"/>
+<path d="M18 18H46V46H18ZM18 18L46 46M46 18L18 46" fill="none" stroke="#d6e8b8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="18" cy="18" r="6" fill="#172923" stroke="#d6e8b8" stroke-width="2"/>
+<circle cx="18" cy="46" r="6" fill="#172923" stroke="#d6e8b8" stroke-width="2"/>
+<circle cx="46" cy="18" r="6" fill="#172923" stroke="#d6e8b8" stroke-width="2"/>
+<circle cx="46" cy="46" r="6" fill="#172923" stroke="#d6e8b8" stroke-width="2"/>
+</g>
+<rect x="20" y="162" width="440" height="388" rx="14" fill="none" stroke="#294c3e" stroke-width="2"/>
+<rect x="34" y="151" width="382" height="25" rx="0" fill="#f7f6f0" stroke="none" stroke-width="1.4"/>
+<text x="42" y="169" class="f1" font-size="15.00" text-anchor="start" fill="#294c3e" letter-spacing="1.25">ORTAK MÜHENDİSLİK STANDARTLARI</text>
+<rect x="36" y="193" width="196" height="109" rx="8" fill="#e5ebdd" stroke="none" stroke-width="1.4"/>
+<text x="134" y="224" class="f1" font-size="19.00" text-anchor="middle" fill="#172923" letter-spacing="0">Kurucu</text>
+<text x="134" y="254" class="f0" font-size="18.00" text-anchor="middle" fill="#294c3e" letter-spacing="0">Yetki verir,</text>
+<text x="134" y="277" class="f0" font-size="18.00" text-anchor="middle" fill="#294c3e" letter-spacing="0">riski kabul eder.</text>
+<rect x="248" y="193" width="196" height="109" rx="8" fill="#e5ebdd" stroke="none" stroke-width="1.4"/>
+<text x="346" y="224" class="f1" font-size="19.00" text-anchor="middle" fill="#172923" letter-spacing="0">Baş mimar</text>
+<text x="346" y="254" class="f0" font-size="18.00" text-anchor="middle" fill="#294c3e" letter-spacing="0">Planı ve kabul</text>
+<text x="346" y="277" class="f0" font-size="18.00" text-anchor="middle" fill="#294c3e" letter-spacing="0">ölçütlerini belirler.</text>
+<rect x="36" y="395" width="196" height="109" rx="8" fill="#e5ebdd" stroke="none" stroke-width="1.4"/>
+<text x="134" y="426" class="f1" font-size="19.00" text-anchor="middle" fill="#172923" letter-spacing="0">Uygulayıcı</text>
+<text x="134" y="456" class="f0" font-size="18.00" text-anchor="middle" fill="#294c3e" letter-spacing="0">Verilen yetkiyle</text>
+<text x="134" y="479" class="f0" font-size="18.00" text-anchor="middle" fill="#294c3e" letter-spacing="0">işi yürütür.</text>
+<rect x="248" y="395" width="196" height="109" rx="8" fill="#e5ebdd" stroke="none" stroke-width="1.4"/>
+<text x="346" y="426" class="f1" font-size="18.03" text-anchor="middle" fill="#172923" letter-spacing="0">Bağımsız doğrulayıcı</text>
+<text x="346" y="456" class="f0" font-size="18.00" text-anchor="middle" fill="#294c3e" letter-spacing="0">Çıktıyı ölçütlere</text>
+<text x="346" y="479" class="f0" font-size="18.00" text-anchor="middle" fill="#294c3e" letter-spacing="0">göre inceler.</text>
+<path d="M134 302V316H346V302" fill="none" stroke="#294c3e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M240 316 L240 327" fill="none" stroke="#294c3e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip)"/>
+<rect x="67" y="329" width="346" height="39" rx="19" fill="#294c3e" stroke="none" stroke-width="1.4"/>
+<text x="240" y="355" class="f1" font-size="18.00" text-anchor="middle" fill="#f7f6f0" letter-spacing="0">Yetkili kapsam ve kabul ölçütleri</text>
+<path d="M240 368V379H134V391" fill="none" stroke="#294c3e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip)"/>
+<path d="M240 379H346V391" fill="none" stroke="#294c3e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip)"/>
+<path d="M134 504V526H187" fill="none" stroke="#294c3e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M293 526H346V508" fill="none" stroke="#294c3e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip)"/>
+<text x="240" y="532" class="f1" font-size="17.00" text-anchor="middle" fill="#172923" letter-spacing="0">İş çıktısı</text>
+<text x="24" y="591" class="f1" font-size="15.00" text-anchor="start" fill="#294c3e" letter-spacing="1.5">TALEP KURALLA ÇELİŞİRSE</text>
+<path d="M40 643 L40 658" fill="none" stroke="#294c3e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip)"/>
+<circle cx="40" cy="628" r="15" fill="#d6e8b8" stroke="none" stroke-width="2"/>
+<text x="40" y="634" class="f1" font-size="17.00" text-anchor="middle" fill="#172923" letter-spacing="0">1</text>
+<text x="68" y="634" class="f0" font-size="19.00" text-anchor="start" fill="#172923" letter-spacing="0">Gerekçeyi açıkla ve itirazı kaydet.</text>
+<path d="M40 691 L40 706" fill="none" stroke="#294c3e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip)"/>
+<circle cx="40" cy="676" r="15" fill="#d6e8b8" stroke="none" stroke-width="2"/>
+<text x="40" y="682" class="f1" font-size="17.00" text-anchor="middle" fill="#172923" letter-spacing="0">2</text>
+<text x="68" y="682" class="f0" font-size="19.00" text-anchor="start" fill="#172923" letter-spacing="0">İlgili işlemi beklet.</text>
+<circle cx="40" cy="724" r="15" fill="#d6e8b8" stroke="none" stroke-width="2"/>
+<text x="40" y="730" class="f1" font-size="17.00" text-anchor="middle" fill="#172923" letter-spacing="0">3</text>
+<text x="68" y="730" class="f0" font-size="19.00" text-anchor="start" fill="#172923" letter-spacing="0">Yetkili bir çözüm bekle.</text>
+<rect x="0" y="765" width="480" height="109" rx="0" fill="#294c3e" stroke="none" stroke-width="1.4"/>
+<text x="24" y="793" class="f1" font-size="15.00" text-anchor="start" fill="#d6e8b8" letter-spacing="1.25">KONTROLLÜ ÖZERKLİK  /  TASARIM</text>
+<text x="24" y="822" class="f0" font-size="18.00" text-anchor="start" fill="#f7f6f0" letter-spacing="0">Tasarım kabul edildi. Gerçek görevlerdeki</text>
+<text x="24" y="845" class="f0" font-size="18.00" text-anchor="start" fill="#f7f6f0" letter-spacing="0">davranışın doğrulanması sürüyor.</text>
+</svg>

@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" lang="tr" xml:lang="tr" width="480" height="1189" viewBox="0 0 480 1189" role="img" aria-labelledby="title desc">
+<title id="title">Sağlayıcıların birbirini tamamlaması ve insan müdahalesinin azaltılması</title>
+<desc id="desc">İki ortamda sandbox başlatma sonuçları. LEA beş kontrol grubu bildirdi. Kurucunun bir görev aktarımı vardı. Ağ kanıtı eksik olduğu için çalışma durdu. Komut onayı isteği sayısı, yürütücünün bu oturumda bildirdiği gözlemdir. Etkin izin modu bu ölçüm için ayrıca doğrulanmadı.</desc>
+<rect width="480" height="1189" fill="#f7f6f0"/>
+<defs>
+<style>.f0,.f1{font-family:Arial,Helvetica,sans-serif}.f2,.f3{font-family:Georgia,serif}.f1,.f3{font-weight:700}</style>
+<marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#294c3e"/></marker>
+</defs>
+<rect x="0" y="0" width="480" height="138" rx="0" fill="#172923" stroke="none" stroke-width="1.4"/>
+<text x="24" y="32" class="f1" font-size="15.00" text-anchor="start" fill="#d6e8b8" letter-spacing="1.8">AI-EGF   /   ŞEKİL 05</text>
+<text x="23" y="78" class="f2" font-size="30.00" text-anchor="start" fill="#f7f6f0" letter-spacing="0">İki çalışma ortamı,</text>
+<text x="23" y="114" class="f2" font-size="30.00" text-anchor="start" fill="#f7f6f0" letter-spacing="0">bir görev aktarımı</text>
+<g transform="translate(392 44)" aria-hidden="true">
+<path d="M5 21H59L48 10M59 43H5L16 54" fill="none" stroke="#d6e8b8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="5" cy="21" r="5" fill="#172923" stroke="#d6e8b8" stroke-width="2"/>
+<circle cx="59" cy="43" r="5" fill="#172923" stroke="#d6e8b8" stroke-width="2"/>
+</g>
+<text x="24" y="175" class="f1" font-size="15.00" text-anchor="start" fill="#294c3e" letter-spacing="1.5">SANDBOX BAŞLATMA   /   20 ARALIK 2026</text>
+<rect x="19" y="195" width="215" height="154" rx="10" fill="#e5ebdd" stroke="none" stroke-width="1.4"/>
+<text x="126" y="227" class="f1" font-size="20.00" text-anchor="middle" fill="#172923" letter-spacing="0">Codex Desktop</text>
+<text x="126" y="251" class="f0" font-size="17.00" text-anchor="middle" fill="#294c3e" letter-spacing="0">Yönetilen ortam</text>
+<text x="126" y="303" class="f1" font-size="39.00" text-anchor="middle" fill="#172923" letter-spacing="0">71</text>
+<text x="126" y="331" class="f1" font-size="17.00" text-anchor="middle" fill="#294c3e" letter-spacing="0">Çıkış kodu</text>
+<rect x="246" y="195" width="215" height="154" rx="10" fill="#e5ebdd" stroke="none" stroke-width="1.4"/>
+<text x="353" y="227" class="f1" font-size="20.00" text-anchor="middle" fill="#172923" letter-spacing="0">Claude Local</text>
+<text x="353" y="251" class="f0" font-size="17.00" text-anchor="middle" fill="#294c3e" letter-spacing="0">Yerel Mac</text>
+<text x="353" y="303" class="f1" font-size="39.00" text-anchor="middle" fill="#172923" letter-spacing="0">rc=0</text>
+<text x="353" y="331" class="f1" font-size="17.00" text-anchor="middle" fill="#294c3e" letter-spacing="0">LEA raporu</text>
+<text x="24" y="389" class="f1" font-size="15.00" text-anchor="start" fill="#294c3e" letter-spacing="1.5">YEREL DENEME   /   DÜZELTİLMİŞ KAYIT</text>
+<path d="M26 441H454" fill="none" stroke="#294c3e" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="32" y="430" class="f0" font-size="18.50" text-anchor="start" fill="#172923" letter-spacing="0">Tamamlanan kontrol grubu</text>
+<text x="445" y="430" class="f1" font-size="19.00" text-anchor="end" fill="#294c3e" letter-spacing="0">5/5</text>
+<path d="M26 480H454" fill="none" stroke="#294c3e" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="32" y="469" class="f0" font-size="18.50" text-anchor="start" fill="#172923" letter-spacing="0">Manuel Terminal işlemi</text>
+<text x="445" y="469" class="f1" font-size="19.00" text-anchor="end" fill="#294c3e" letter-spacing="0">0</text>
+<path d="M26 519H454" fill="none" stroke="#294c3e" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="32" y="508" class="f0" font-size="18.50" text-anchor="start" fill="#172923" letter-spacing="0">Elle dosya taşıma</text>
+<text x="445" y="508" class="f1" font-size="19.00" text-anchor="end" fill="#294c3e" letter-spacing="0">0</text>
+<path d="M26 558H454" fill="none" stroke="#294c3e" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="32" y="547" class="f0" font-size="18.50" text-anchor="start" fill="#172923" letter-spacing="0">Komut onayı isteği (bildirilen)</text>
+<text x="445" y="547" class="f1" font-size="19.00" text-anchor="end" fill="#294c3e" letter-spacing="0">0</text>
+<path d="M26 597H454" fill="none" stroke="#294c3e" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="32" y="586" class="f0" font-size="18.50" text-anchor="start" fill="#172923" letter-spacing="0">Komut süresi</text>
+<text x="445" y="586" class="f1" font-size="19.00" text-anchor="end" fill="#294c3e" letter-spacing="0">≈ 8 sn</text>
+<path d="M26 636H454" fill="none" stroke="#294c3e" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="32" y="625" class="f0" font-size="18.50" text-anchor="start" fill="#172923" letter-spacing="0">AI kaynak tüketimi</text>
+<text x="445" y="625" class="f1" font-size="19.00" text-anchor="end" fill="#294c3e" letter-spacing="0">N/A</text>
+<rect x="19" y="637" width="442" height="40" rx="5" fill="#d6e8b8" stroke="none" stroke-width="1.4"/>
+<text x="32" y="664" class="f1" font-size="18.50" text-anchor="start" fill="#172923" letter-spacing="0">Kurucunun görev aktarımı</text>
+<text x="445" y="664" class="f1" font-size="19.00" text-anchor="end" fill="#294c3e" letter-spacing="0">1</text>
+<text x="24" y="719" class="f1" font-size="15.00" text-anchor="start" fill="#294c3e" letter-spacing="1.5">SONRAKİ GÖREV   /   KONTROLLÜ DEVİR</text>
+<path d="M44 752V911" fill="none" stroke="#294c3e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="44" cy="752" r="8" fill="#f7f6f0" stroke="#294c3e" stroke-width="2"/>
+<circle cx="44" cy="752" r="4" fill="#294c3e" stroke="none" stroke-width="2"/>
+<text x="68" y="757" class="f0" font-size="18.00" text-anchor="start" fill="#172923" letter-spacing="0">Codex görev paketini hazırladı.</text>
+<circle cx="44" cy="793" r="8" fill="#f7f6f0" stroke="#294c3e" stroke-width="2"/>
+<circle cx="44" cy="793" r="4" fill="#294c3e" stroke="none" stroke-width="2"/>
+<text x="68" y="798" class="f0" font-size="18.00" text-anchor="start" fill="#172923" letter-spacing="0">Baş mimar dosya bütünlüğünü</text>
+<text x="68" y="821" class="f0" font-size="18.00" text-anchor="start" fill="#172923" letter-spacing="0">bağımsız olarak doğruladı.</text>
+<circle cx="44" cy="855" r="8" fill="#f7f6f0" stroke="#294c3e" stroke-width="2"/>
+<circle cx="44" cy="855" r="4" fill="#294c3e" stroke="none" stroke-width="2"/>
+<text x="68" y="860" class="f0" font-size="18.00" text-anchor="start" fill="#172923" letter-spacing="0">LEA kendi kanalından aldığı dosyanın</text>
+<text x="68" y="883" class="f0" font-size="18.00" text-anchor="start" fill="#172923" letter-spacing="0">eşleştiğini bildirdi.</text>
+<circle cx="44" cy="917" r="8" fill="#f7f6f0" stroke="#294c3e" stroke-width="2"/>
+<circle cx="44" cy="917" r="4" fill="#294c3e" stroke="none" stroke-width="2"/>
+<text x="68" y="922" class="f0" font-size="18.00" text-anchor="start" fill="#172923" letter-spacing="0">Etkin ağ politikası kanıtlanamadı.</text>
+<rect x="22" y="945" width="436" height="52" rx="8" fill="#294c3e" stroke="none" stroke-width="1.4"/>
+<text x="240" y="978" class="f1" font-size="18.00" text-anchor="middle" fill="#f7f6f0" letter-spacing="0">Stage A  ·  NOT READY     /     Pilot 07  ·  HOLD</text>
+<text x="24" y="1031" class="f0" font-size="18.00" text-anchor="start" fill="#172923" letter-spacing="0">Tam izolasyon ve bağımsız operasyonel kabul</text>
+<text x="24" y="1054" class="f0" font-size="18.00" text-anchor="start" fill="#172923" letter-spacing="0">henüz doğrulanmadı.</text>
+<rect x="0" y="1080" width="480" height="109" rx="0" fill="#294c3e" stroke="none" stroke-width="1.4"/>
+<text x="24" y="1108" class="f1" font-size="15.00" text-anchor="start" fill="#d6e8b8" letter-spacing="1.25">HEDEF   /   HENÜZ GERÇEKLEŞMEDİ</text>
+<text x="24" y="1137" class="f0" font-size="18.00" text-anchor="start" fill="#f7f6f0" letter-spacing="0">Ajanlar arasındaki rutin görev devirlerinde</text>
+<text x="24" y="1160" class="f0" font-size="18.00" text-anchor="start" fill="#f7f6f0" letter-spacing="0">Kurucunun kopyala-yapıştır sayısı sıfır olsun.</text>
+</svg>

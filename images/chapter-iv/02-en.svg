@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" lang="en" xml:lang="en" width="480" height="1075" viewBox="0 0 480 1075" role="img" aria-labelledby="title desc">
+<title id="title">The Road to World Class AI Engineering</title>
+<desc id="desc">Current work is at KM-4. Strategic alignment applies to new tasks and major scope changes across the roadmap.</desc>
+<rect width="480" height="1075" fill="#f7f6f0"/>
+<defs>
+<style>.f0,.f1{font-family:Arial,Helvetica,sans-serif}.f2,.f3{font-family:Georgia,serif}.f1,.f3{font-weight:700}</style>
+<marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#294c3e"/></marker>
+</defs>
+<rect x="0" y="0" width="480" height="138" rx="0" fill="#172923" stroke="none" stroke-width="1.4"/>
+<text x="24" y="32" class="f1" font-size="15.00" text-anchor="start" fill="#d6e8b8" letter-spacing="1.8">AI-EGF   /   FIGURE 02</text>
+<text x="23" y="78" class="f2" font-size="30.00" text-anchor="start" fill="#f7f6f0" letter-spacing="0">The Road to World</text>
+<text x="23" y="114" class="f2" font-size="30.00" text-anchor="start" fill="#f7f6f0" letter-spacing="0">Class AI Engineering</text>
+<g transform="translate(392 44)" aria-hidden="true">
+<path d="M6 56H23V40H40V24H57V8M43 8H57L45 20" fill="none" stroke="#d6e8b8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="6" cy="56" r="4" fill="#d6e8b8" stroke="none" stroke-width="2"/>
+<circle cx="23" cy="40" r="4" fill="#d6e8b8" stroke="none" stroke-width="2"/>
+<circle cx="40" cy="24" r="4" fill="#d6e8b8" stroke="none" stroke-width="2"/>
+</g>
+<text x="24" y="174" class="f1" font-size="15.00" text-anchor="start" fill="#294c3e" letter-spacing="1.5">MASTER ROADMAP   /   20 DEC 2026</text>
+<path d="M34 215V593" fill="none" stroke="#294c3e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 6"/>
+<circle cx="34" cy="215" r="8" fill="#f7f6f0" stroke="#294c3e" stroke-width="2"/>
+<text x="53" y="221" class="f1" font-size="17.00" text-anchor="start" fill="#172923" letter-spacing="0">KM-0 – KM-3</text>
+<text x="167" y="221" class="f0" font-size="18.00" text-anchor="start" fill="#172923" letter-spacing="0">Engineering foundations</text>
+<rect x="15" y="243" width="450" height="44" rx="22" fill="#d6e8b8" stroke="none" stroke-width="1.4"/>
+<circle cx="34" cy="265" r="8" fill="#294c3e" stroke="#294c3e" stroke-width="2"/>
+<circle cx="34" cy="265" r="3" fill="#f7f6f0" stroke="none" stroke-width="2"/>
+<text x="53" y="271" class="f1" font-size="17.00" text-anchor="start" fill="#172923" letter-spacing="0">KM-4</text>
+<text x="167" y="271" class="f0" font-size="18.00" text-anchor="start" fill="#172923" letter-spacing="0">Pilot preparation</text>
+<text x="450" y="270" class="f1" font-size="15.00" text-anchor="end" fill="#294c3e" letter-spacing="0.8">NOW</text>
+<circle cx="34" cy="315" r="8" fill="#f7f6f0" stroke="#294c3e" stroke-width="2"/>
+<text x="53" y="321" class="f1" font-size="17.00" text-anchor="start" fill="#172923" letter-spacing="0">KM-5 – KM-6</text>
+<text x="167" y="321" class="f0" font-size="18.00" text-anchor="start" fill="#172923" letter-spacing="0">Verification and effectiveness</text>
+<circle cx="34" cy="365" r="8" fill="#f7f6f0" stroke="#294c3e" stroke-width="2"/>
+<text x="53" y="371" class="f1" font-size="17.00" text-anchor="start" fill="#172923" letter-spacing="0">KM-7</text>
+<text x="167" y="371" class="f0" font-size="18.00" text-anchor="start" fill="#172923" letter-spacing="0">Engineering lifecycle</text>
+<circle cx="34" cy="415" r="8" fill="#f7f6f0" stroke="#294c3e" stroke-width="2"/>
+<text x="53" y="421" class="f1" font-size="17.00" text-anchor="start" fill="#172923" letter-spacing="0">KM-8</text>
+<text x="167" y="421" class="f0" font-size="18.00" text-anchor="start" fill="#172923" letter-spacing="0">Dynamic AI team orchestration</text>
+<text x="167" y="445" class="f1" font-size="17.00" text-anchor="start" fill="#294c3e" letter-spacing="0">Integration deferred.</text>
+<circle cx="34" cy="493" r="8" fill="#f7f6f0" stroke="#294c3e" stroke-width="2"/>
+<text x="53" y="499" class="f1" font-size="17.00" text-anchor="start" fill="#172923" letter-spacing="0">KM-9</text>
+<text x="167" y="499" class="f0" font-size="18.00" text-anchor="start" fill="#172923" letter-spacing="0">Universal project initialization</text>
+<circle cx="34" cy="543" r="8" fill="#f7f6f0" stroke="#294c3e" stroke-width="2"/>
+<text x="53" y="549" class="f1" font-size="17.00" text-anchor="start" fill="#172923" letter-spacing="0">KM-10</text>
+<text x="167" y="549" class="f0" font-size="18.00" text-anchor="start" fill="#172923" letter-spacing="0">End-to-end engineering pilot</text>
+<circle cx="34" cy="593" r="8" fill="#f7f6f0" stroke="#294c3e" stroke-width="2"/>
+<text x="53" y="599" class="f1" font-size="17.00" text-anchor="start" fill="#172923" letter-spacing="0">KM-11</text>
+<text x="167" y="589" class="f0" font-size="18.00" text-anchor="start" fill="#172923" letter-spacing="0">World Class AI Engineering</text>
+<text x="167" y="612" class="f0" font-size="18.00" text-anchor="start" fill="#172923" letter-spacing="0">acceptance</text>
+<rect x="18" y="642" width="444" height="302" rx="10" fill="#e5ebdd" stroke="none" stroke-width="1.4"/>
+<text x="35" y="676" class="f2" font-size="25.00" text-anchor="start" fill="#172923" letter-spacing="0">Strategic alignment gate</text>
+<text x="53" y="733" class="f2" font-size="26.00" text-anchor="middle" fill="#294c3e" letter-spacing="0">1</text>
+<text x="84" y="716" class="f0" font-size="18.00" text-anchor="start" fill="#172923" letter-spacing="0">Does this bring us closer to WORLD</text>
+<text x="84" y="739" class="f0" font-size="18.00" text-anchor="start" fill="#172923" letter-spacing="0">CLASS AI ENGINEERING?</text>
+<path d="M36 765H442" fill="none" stroke="#294c3e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="53" y="815" class="f2" font-size="26.00" text-anchor="middle" fill="#294c3e" letter-spacing="0">2</text>
+<text x="84" y="798" class="f0" font-size="18.00" text-anchor="start" fill="#172923" letter-spacing="0">Do we need it now to complete</text>
+<text x="84" y="821" class="f0" font-size="18.00" text-anchor="start" fill="#172923" letter-spacing="0">the current milestone?</text>
+<path d="M36 847H442" fill="none" stroke="#294c3e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="53" y="897" class="f2" font-size="26.00" text-anchor="middle" fill="#294c3e" letter-spacing="0">3</text>
+<text x="84" y="880" class="f0" font-size="18.00" text-anchor="start" fill="#172923" letter-spacing="0">Is there a simpler, reliable way</text>
+<text x="84" y="903" class="f0" font-size="18.00" text-anchor="start" fill="#172923" letter-spacing="0">to achieve the same result?</text>
+<rect x="0" y="966" width="480" height="109" rx="0" fill="#294c3e" stroke="none" stroke-width="1.4"/>
+<text x="24" y="994" class="f1" font-size="15.00" text-anchor="start" fill="#d6e8b8" letter-spacing="1.25">AT EACH STAGE   /   DECISION RULE</text>
+<text x="24" y="1023" class="f0" font-size="18.00" text-anchor="start" fill="#f7f6f0" letter-spacing="0">Defer work that fails either of the first two tests.</text>
+<text x="24" y="1046" class="f0" font-size="18.00" text-anchor="start" fill="#f7f6f0" letter-spacing="0">Consider the simpler reliable approach first.</text>
+</svg>

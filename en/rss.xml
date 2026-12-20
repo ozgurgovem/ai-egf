@@ -7,6 +7,13 @@
   <language>en</language>
   <atom:link href="https://ai-egf.org/en/rss.xml" rel="self" type="application/rss+xml" />
   <item>
+    <title>Chapter IV — Nobody Is Above the Standard</title>
+    <description>A spent authorization, a task delivered but unrecognized and the Founder’s uncounted work.</description>
+    <link>https://ai-egf.org/en/journal/#standard-2026-12-21</link>
+    <guid isPermaLink="false">AI-EGF-2026-12-21-01</guid>
+    <pubDate>Sun, 20 Dec 2026 21:40:00 GMT</pubDate>
+  </item>
+  <item>
     <title>Chapter III — Can We Say More with Fewer Tokens?</title>
     <description>A vowel-removal experiment, a Turkish and English token comparison, and research into selective knowledge loading.</description>
     <link>https://ai-egf.org/en/journal/#token-research-2026-12-16</link>

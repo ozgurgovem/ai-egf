@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" lang="tr" xml:lang="tr" width="480" height="1167" viewBox="0 0 480 1167" role="img" aria-labelledby="title desc">
+<title id="title">Evrensel mühendislik yaşam döngüsü</title>
+<desc id="desc">Seçenekler karşılaştırılır. Geliştirme ve yayın ayrı izinler gerektirir. Kullanımda edinilen bilgi bir sonraki projeyi besler.</desc>
+<rect width="480" height="1167" fill="#f7f6f0"/>
+<defs>
+<style>.f0,.f1{font-family:Arial,Helvetica,sans-serif}.f2,.f3{font-family:Georgia,serif}.f1,.f3{font-weight:700}</style>
+<marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#294c3e"/></marker>
+</defs>
+<rect x="0" y="0" width="480" height="138" rx="0" fill="#172923" stroke="none" stroke-width="1.4"/>
+<text x="24" y="32" class="f1" font-size="15.00" text-anchor="start" fill="#d6e8b8" letter-spacing="1.8">AI-EGF   /   ŞEKİL 03</text>
+<text x="23" y="78" class="f2" font-size="30.00" text-anchor="start" fill="#f7f6f0" letter-spacing="0">Evrensel mühendislik</text>
+<text x="23" y="114" class="f2" font-size="30.00" text-anchor="start" fill="#f7f6f0" letter-spacing="0">yaşam döngüsü</text>
+<g transform="translate(392 44)" aria-hidden="true">
+<path d="M9 22A26 26 0 0 1 56 19M56 6V19H43M56 42A26 26 0 0 1 9 45M9 58V45H22" fill="none" stroke="#d6e8b8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="32" cy="32" r="6" fill="#d6e8b8" stroke="none" stroke-width="2"/>
+</g>
+<path d="M253 1034H26V196H53" fill="none" stroke="#294c3e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip)"/>
+<rect x="56" y="162" width="399" height="68" rx="9" fill="#e5ebdd" stroke="none" stroke-width="1.4"/>
+<text x="255" y="190" class="f1" font-size="20.00" text-anchor="middle" fill="#172923" letter-spacing="0">Fikir ve ihtiyaç</text>
+<text x="255" y="214" class="f0" font-size="18.00" text-anchor="middle" fill="#172923" letter-spacing="0">Kurucuyla problemi netleştir.</text>
+<path d="M255 230 L255 249" fill="none" stroke="#294c3e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip)"/>
+<text x="255" y="272" class="f1" font-size="20.00" text-anchor="middle" fill="#172923" letter-spacing="0">Hızlı karşılaştırma</text>
+<path d="M255 284H145V389H255" fill="none" stroke="#294c3e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M255 284H356V303" fill="none" stroke="#294c3e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 6" marker-end="url(#tip)"/>
+<rect x="254" y="307" width="201" height="69" rx="8" fill="none" stroke="#294c3e" stroke-width="1.4"/>
+<text x="355" y="335" class="f1" font-size="18.00" text-anchor="middle" fill="#172923" letter-spacing="0">Derin araştırma</text>
+<text x="355" y="360" class="f0" font-size="17.00" text-anchor="middle" fill="#172923" letter-spacing="0">Gerekirse ayrı GO</text>
+<path d="M356 376V389H255" fill="none" stroke="#294c3e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="61" y="311" width="165" height="34" rx="5" fill="#f7f6f0" stroke="none" stroke-width="1.4"/>
+<text x="145" y="334" class="f0" font-size="17.00" text-anchor="middle" fill="#172923" letter-spacing="0">Yeterliyse</text>
+<path d="M255 389 L255 403" fill="none" stroke="#294c3e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip)"/>
+<rect x="56" y="406" width="399" height="44" rx="8" fill="#294c3e" stroke="none" stroke-width="1.4"/>
+<text x="255" y="434" class="f1" font-size="19.00" text-anchor="middle" fill="#f7f6f0" letter-spacing="0">Geliştir, satın al veya yeniden kullan</text>
+<path d="M255 450V461H151V480" fill="none" stroke="#294c3e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip)"/>
+<path d="M255 461H360V480" fill="none" stroke="#294c3e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip)"/>
+<rect x="56" y="484" width="190" height="173" rx="9" fill="#e5ebdd" stroke="none" stroke-width="1.4"/>
+<rect x="266" y="484" width="189" height="173" rx="9" fill="#e5ebdd" stroke="none" stroke-width="1.4"/>
+<text x="151" y="513" class="f1" font-size="18.00" text-anchor="middle" fill="#172923" letter-spacing="0">Geliştirme</text>
+<text x="360" y="513" class="f1" font-size="18.00" text-anchor="middle" fill="#172923" letter-spacing="0">Alım veya kullanım</text>
+<text x="151" y="542" class="f0" font-size="17.50" text-anchor="middle" fill="#294c3e" letter-spacing="0">Ekip ve model seç.</text>
+<text x="151" y="565" class="f0" font-size="17.50" text-anchor="middle" fill="#294c3e" letter-spacing="0">Plan hazırla.</text>
+<rect x="65" y="580" width="172" height="34" rx="5" fill="#d6e8b8" stroke="none" stroke-width="1.4"/>
+<text x="151" y="603" class="f1" font-size="17.50" text-anchor="middle" fill="#172923" letter-spacing="0">Kurucu onayı</text>
+<text x="151" y="639" class="f0" font-size="17.50" text-anchor="middle" fill="#172923" letter-spacing="0">Kontrollü geliştir.</text>
+<text x="360" y="542" class="f0" font-size="17.50" text-anchor="middle" fill="#294c3e" letter-spacing="0">Uygunluğu incele.</text>
+<text x="360" y="568" class="f0" font-size="17.50" text-anchor="middle" fill="#294c3e" letter-spacing="0">Gerekli izinleri al.</text>
+<text x="360" y="594" class="f0" font-size="17.50" text-anchor="middle" fill="#294c3e" letter-spacing="0">Mevcut çözümü</text>
+<text x="360" y="620" class="f0" font-size="17.50" text-anchor="middle" fill="#294c3e" letter-spacing="0">uyarla.</text>
+<path d="M151 657V670H360V657" fill="none" stroke="#294c3e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M255 670 L255 688" fill="none" stroke="#294c3e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip)"/>
+<rect x="56" y="690" width="399" height="44" rx="9" fill="#e5ebdd" stroke="none" stroke-width="1.4"/>
+<text x="255" y="719" class="f1" font-size="18.50" text-anchor="middle" fill="#172923" letter-spacing="0">Bağımsız doğrulama</text>
+<path d="M255 734 L255 752" fill="none" stroke="#294c3e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip)"/>
+<rect x="56" y="755" width="399" height="44" rx="9" fill="#e5ebdd" stroke="none" stroke-width="1.4"/>
+<text x="255" y="784" class="f1" font-size="18.50" text-anchor="middle" fill="#172923" letter-spacing="0">Kabul kararı</text>
+<path d="M255 799 L255 817" fill="none" stroke="#294c3e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip)"/>
+<rect x="56" y="820" width="399" height="44" rx="9" fill="#d6e8b8" stroke="none" stroke-width="1.4"/>
+<text x="255" y="849" class="f1" font-size="18.50" text-anchor="middle" fill="#172923" letter-spacing="0">Ayrı yayın veya aktivasyon izni</text>
+<path d="M255 864 L255 882" fill="none" stroke="#294c3e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip)"/>
+<rect x="56" y="885" width="399" height="44" rx="9" fill="#e5ebdd" stroke="none" stroke-width="1.4"/>
+<text x="255" y="914" class="f1" font-size="18.50" text-anchor="middle" fill="#172923" letter-spacing="0">İşletim, izleme ve geri dönüş planı</text>
+<path d="M255 929 L255 947" fill="none" stroke="#294c3e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip)"/>
+<rect x="56" y="950" width="399" height="65" rx="9" fill="#294c3e" stroke="none" stroke-width="1.4"/>
+<text x="255" y="976" class="f1" font-size="19.00" text-anchor="middle" fill="#f7f6f0" letter-spacing="0">Kapalı döngü öğrenme</text>
+<text x="255" y="1000" class="f0" font-size="17.00" text-anchor="middle" fill="#d6e8b8" letter-spacing="0">Learning Center  +  Cost Deployment</text>
+<path d="M253 1015V1034" fill="none" stroke="#294c3e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="0" y="1058" width="480" height="109" rx="0" fill="#294c3e" stroke="none" stroke-width="1.4"/>
+<text x="24" y="1086" class="f1" font-size="15.00" text-anchor="start" fill="#d6e8b8" letter-spacing="1.25">HEDEF MODEL   /   GERİ BESLEME</text>
+<text x="24" y="1115" class="f0" font-size="18.00" text-anchor="start" fill="#f7f6f0" letter-spacing="0">Öğrenimleri ve maliyet bulgularını sonraki</text>
+<text x="24" y="1138" class="f0" font-size="18.00" text-anchor="start" fill="#f7f6f0" letter-spacing="0">projenin keşif ve planlama adımlarına taşı.</text>
+</svg>

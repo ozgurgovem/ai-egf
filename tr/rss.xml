@@ -7,6 +7,13 @@
   <language>tr</language>
   <atom:link href="https://ai-egf.org/tr/rss.xml" rel="self" type="application/rss+xml" />
   <item>
+    <title>Bölüm IV — Patron da Kurallara Uyacak</title>
+    <description>Kullanılmış bir izin, iletilen ama tanınmayan bir görev ve Founder'ın hesaba katılmayan emeği.</description>
+    <link>https://ai-egf.org/tr/journal/#standard-2026-12-21</link>
+    <guid isPermaLink="false">AI-EGF-2026-12-21-01</guid>
+    <pubDate>Sun, 20 Dec 2026 21:40:00 GMT</pubDate>
+  </item>
+  <item>
     <title>Bölüm III — Biraz Daha Az Konuşabilir miyiz?</title>
     <description>Sesli harf çıkarma deneyi, Türkçe ve İngilizce token ölçümü ve seçici bilgi yükleme araştırması.</description>
     <link>https://ai-egf.org/tr/journal/#token-research-2026-12-16</link>

@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" lang="tr" xml:lang="tr" width="480" height="1102" viewBox="0 0 480 1102" role="img" aria-labelledby="title desc">
+<title id="title">Evrensel oturum başlangıcı ve uyarlanabilir yönetişim</title>
+<desc id="desc">Görev türü gereken kontrolleri belirler. Mühendislik oturumunda proje, güncel karar ve yetki doğrulanır. Eksik kanıtla işlem bekletilir.</desc>
+<rect width="480" height="1102" fill="#f7f6f0"/>
+<defs>
+<style>.f0,.f1{font-family:Arial,Helvetica,sans-serif}.f2,.f3{font-family:Georgia,serif}.f1,.f3{font-weight:700}</style>
+<marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#294c3e"/></marker>
+</defs>
+<rect x="0" y="0" width="480" height="138" rx="0" fill="#172923" stroke="none" stroke-width="1.4"/>
+<text x="24" y="32" class="f1" font-size="15.00" text-anchor="start" fill="#d6e8b8" letter-spacing="1.8">AI-EGF   /   ŞEKİL 06</text>
+<text x="23" y="78" class="f2" font-size="30.00" text-anchor="start" fill="#f7f6f0" letter-spacing="0">Oturum başlangıcı ve</text>
+<text x="23" y="114" class="f2" font-size="30.00" text-anchor="start" fill="#f7f6f0" letter-spacing="0">uyarlanabilir yönetişim</text>
+<g transform="translate(392 44)" aria-hidden="true">
+<path d="M6 32H28M28 10V54M28 10H54M28 32H54M28 54H54" fill="none" stroke="#d6e8b8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="54" cy="10" r="5" fill="#d6e8b8" stroke="none" stroke-width="2"/>
+<circle cx="54" cy="32" r="5" fill="#d6e8b8" stroke="none" stroke-width="2"/>
+<circle cx="54" cy="54" r="5" fill="#d6e8b8" stroke="none" stroke-width="2"/>
+<circle cx="6" cy="32" r="5" fill="#172923" stroke="#d6e8b8" stroke-width="2"/>
+</g>
+<text x="24" y="174" class="f1" font-size="15.00" text-anchor="start" fill="#294c3e" letter-spacing="1.5">YÖNETİŞİM   /   KONSEPT ÖNERİSİ</text>
+<text x="24" y="210" class="f0" font-size="18.00" text-anchor="start" fill="#172923" letter-spacing="0">Risk, etki, kalıcılık, karmaşıklık ve proje bağını</text>
+<text x="24" y="233" class="f0" font-size="18.00" text-anchor="start" fill="#172923" letter-spacing="0">incele. Görev değişirse yeniden değerlendir.</text>
+<rect x="23" y="256" width="414" height="67" rx="9" fill="#e5ebdd" stroke="none" stroke-width="1.4"/>
+<text x="55" y="298" class="f1" font-size="23.00" text-anchor="middle" fill="#294c3e" letter-spacing="0">L0</text>
+<text x="90" y="283" class="f1" font-size="19.00" text-anchor="start" fill="#172923" letter-spacing="0">Günlük yardım</text>
+<text x="90" y="308" class="f0" font-size="17.00" text-anchor="start" fill="#172923" letter-spacing="0">EKM devreye girmez.</text>
+<rect x="23" y="332" width="414" height="67" rx="9" fill="#e5ebdd" stroke="none" stroke-width="1.4"/>
+<text x="55" y="374" class="f1" font-size="23.00" text-anchor="middle" fill="#294c3e" letter-spacing="0">L1</text>
+<text x="90" y="359" class="f1" font-size="19.00" text-anchor="start" fill="#172923" letter-spacing="0">Yapılandırılmış görev</text>
+<text x="90" y="384" class="f0" font-size="17.00" text-anchor="start" fill="#172923" letter-spacing="0">Yalnız gerekli kontroller uygulanır.</text>
+<rect x="23" y="408" width="414" height="67" rx="9" fill="#d6e8b8" stroke="none" stroke-width="1.4"/>
+<text x="55" y="450" class="f1" font-size="23.00" text-anchor="middle" fill="#294c3e" letter-spacing="0">L2</text>
+<text x="90" y="435" class="f1" font-size="19.00" text-anchor="start" fill="#172923" letter-spacing="0">Mühendislik projesi</text>
+<text x="90" y="460" class="f0" font-size="17.00" text-anchor="start" fill="#172923" letter-spacing="0">Mühendislik yaşam döngüsünü uygula.</text>
+<rect x="23" y="484" width="414" height="67" rx="9" fill="#d6e8b8" stroke="none" stroke-width="1.4"/>
+<text x="55" y="526" class="f1" font-size="23.00" text-anchor="middle" fill="#294c3e" letter-spacing="0">L3</text>
+<text x="90" y="511" class="f1" font-size="19.00" text-anchor="start" fill="#172923" letter-spacing="0">Kritik mühendislik</text>
+<text x="90" y="536" class="f0" font-size="17.00" text-anchor="start" fill="#172923" letter-spacing="0">Tam yönetişim ve bağımsız doğrulama.</text>
+<path d="M438 441H455V550H240V570M438 517H455" fill="none" stroke="#294c3e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M240 550 L240 570" fill="none" stroke="#294c3e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip)"/>
+<rect x="23" y="575" width="434" height="49" rx="8" fill="#294c3e" stroke="none" stroke-width="1.4"/>
+<text x="240" y="606" class="f1" font-size="20.00" text-anchor="middle" fill="#f7f6f0" letter-spacing="0">L2 / L3   ·   Oturum başlangıcı</text>
+<text x="240" y="657" class="f0" font-size="18.00" text-anchor="middle" fill="#172923" letter-spacing="0">Proje kaydı ve güncel kaynak sürümü</text>
+<path d="M240 664 L240 680" fill="none" stroke="#294c3e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip)"/>
+<text x="240" y="699" class="f0" font-size="18.00" text-anchor="middle" fill="#172923" letter-spacing="0">Proje sözleşmesi, kararlar ve yetkiler</text>
+<path d="M240 706 L240 722" fill="none" stroke="#294c3e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip)"/>
+<text x="240" y="741" class="f1" font-size="18.00" text-anchor="middle" fill="#172923" letter-spacing="0">Asgari doğrulanmış bağlam</text>
+<path d="M240 751V767H126V783" fill="none" stroke="#294c3e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip)"/>
+<path d="M240 767H354V783" fill="none" stroke="#294c3e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip)"/>
+<rect x="19" y="788" width="215" height="72" rx="8" fill="#e5ebdd" stroke="none" stroke-width="1.4"/>
+<text x="126" y="814" class="f0" font-size="17.00" text-anchor="middle" fill="#172923" letter-spacing="0">Kanıt tam</text>
+<text x="126" y="843" class="f1" font-size="19.00" text-anchor="middle" fill="#294c3e" letter-spacing="0">HAZIR</text>
+<rect x="246" y="788" width="215" height="72" rx="8" fill="#e5ebdd" stroke="none" stroke-width="1.4"/>
+<text x="353" y="814" class="f0" font-size="17.00" text-anchor="middle" fill="#172923" letter-spacing="0">Eksik veya çelişkili</text>
+<text x="353" y="843" class="f1" font-size="19.00" text-anchor="middle" fill="#294c3e" letter-spacing="0">BEKLET</text>
+<text x="24" y="898" class="f0" font-size="18.00" text-anchor="start" fill="#172923" letter-spacing="0">Hazır olmak yürütme izni vermez. Sağlayıcılar</text>
+<text x="24" y="921" class="f0" font-size="18.00" text-anchor="start" fill="#172923" letter-spacing="0">arası işleyiş ve kanıt eksikse işlemin otomatik</text>
+<text x="24" y="944" class="f0" font-size="18.00" text-anchor="start" fill="#172923" letter-spacing="0">engellenmesi henüz doğrulanmadı.</text>
+<rect x="0" y="970" width="480" height="132" rx="0" fill="#294c3e" stroke="none" stroke-width="1.4"/>
+<text x="24" y="998" class="f1" font-size="15.00" text-anchor="start" fill="#d6e8b8" letter-spacing="1.25">BAŞLANGIÇ EŞİKLERİ   /   TASARIM</text>
+<text x="24" y="1027" class="f0" font-size="18.00" text-anchor="start" fill="#f7f6f0" letter-spacing="0">Yerleşik başlangıç ilk model çağrısından önce,</text>
+<text x="24" y="1050" class="f0" font-size="18.00" text-anchor="start" fill="#f7f6f0" letter-spacing="0">görevin tetiklediği başlangıç ise ilk esas yanıt</text>
+<text x="24" y="1073" class="f0" font-size="18.00" text-anchor="start" fill="#f7f6f0" letter-spacing="0">ve doğrulama dışındaki ilk işlem öncesinde.</text>
+</svg>
