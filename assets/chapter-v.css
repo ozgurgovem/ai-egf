@@ -1,0 +1,75 @@
+#chapter-v-2026-12-27 {
+  --paper: #f7f6f0;
+  --ink: #172923;
+  --dark: #294c3e;
+  --leaf: #d6e8b8;
+  --pale: #e5ebdd;
+  background: var(--paper);
+  color: var(--ink);
+  font: 17px/1.68 system-ui, sans-serif;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.chapter-v .folio { margin: 0 auto; }
+.chapter-v .chapter {
+  padding: clamp(1.2rem, 4vw, 3rem);
+  border-top: 5px solid var(--leaf);
+  background: var(--ink);
+  color: var(--paper);
+  margin-bottom: 2.4rem;
+}
+.chapter-v .chapter h1 {
+  margin: .65em 0 .42em;
+  font: 400 clamp(2rem, 4.3vw, 3.55rem)/1.1 Georgia, serif;
+  letter-spacing: -.025em;
+  color: var(--paper);
+  text-wrap: balance;
+}
+.chapter-v .chapter p { margin: 0; color: var(--leaf); font: italic 1.2rem/1.4 Georgia, serif; }
+.chapter-v .chapter time { display: block; color: var(--pale); margin-top: 1.55rem; font-size: .88rem; }
+.chapter-v .story-text { margin: auto; max-width: 53rem; font: clamp(1.125rem, 1.36vw, 1.25rem)/1.7 Georgia, serif; }
+.chapter-v :is(.story-text, .chapter-v-notes) p { max-width: none; margin: 0 0 1.1em; }
+.chapter-v .story-text .dialogue { border-inline-start: 3px solid #aac087; padding-inline-start: .8em; color: var(--dark); }
+.chapter-v .chapter-v-notes { max-width: 56rem; margin: 4rem auto 0; padding-top: 2rem; border-top: 1px solid var(--dark); }
+.chapter-v .chapter-v-notes h2 { font: 400 clamp(2rem, 4vw, 3rem)/1.12 Georgia, serif; margin: 0 0 1em; }
+.chapter-v .chapter-v-notes h3 { font: 400 clamp(1.6rem, 3vw, 2rem)/1.2 Georgia, serif; margin: 1.7em 0 .8em; }
+.chapter-v .chapter-v-notes h4 { margin-block: 1.5em .6em; font-size: 1.2rem; }
+.chapter-v a { color: #234b39; text-decoration: underline; text-underline-offset: .2em; }
+.chapter-v :is(a, button, summary, [tabindex]):focus-visible { outline: 3px solid #386749; outline-offset: 3px; }
+.chapter-v .governance-figure { margin: 2rem 0; padding: .8rem; border: 1px solid #c2cdbb; }
+.chapter-v .governance-figure img { display: block; width: 100%; height: auto; }
+.chapter-v .governance-figure figcaption { margin-top: .75rem; font-size: .91rem; }
+.chapter-v .governance-figure .figure-link { display: inline-flex; align-items: center; min-height: 44px; }
+.chapter-v .governance-figure summary { cursor: pointer; padding-block: .55rem; }
+.chapter-v .governance-figure dt { font-weight: 700; }
+.chapter-v .governance-figure dd { margin: 0 0 .8rem; }
+.chapter-v .jei-table table { margin-block: 1.25rem; width: 100%; border-collapse: collapse; }
+.chapter-v .jei-table :is(th, td) { text-align: left; vertical-align: top; padding: .7rem .5rem; border-bottom: 1px solid #cad5c4; }
+.chapter-v .jei-table thead th { color: var(--paper); background: var(--dark); }
+.chapter-v .jei-table tbody tr:nth-child(odd) { background: var(--pale); }
+.chapter-v .starter-prompt-tools { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem; }
+.chapter-v .starter-prompt-tools button {
+  cursor: pointer;
+  min-height: 44px;
+  padding: .45rem .8rem;
+  border: 1px solid var(--dark);
+  border-radius: .2rem;
+  background: var(--pale);
+  color: var(--ink);
+  font: inherit;
+}
+.chapter-v .starter-prompt pre {
+  max-width: 100%;
+  margin: .55rem 0 1.4rem;
+  padding: .8rem 1rem;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  border: 1px solid #c2cdbb;
+  background: var(--pale);
+  color: var(--ink);
+}
+.chapter-v .starter-prompt code { font: .9rem/1.55 ui-monospace, monospace; }
+@media (max-width: 760px) {
+  .chapter-v .governance-figure, .chapter-v .starter-prompt pre { padding: .55rem; }
+  .chapter-v .jei-table table { min-width: 22rem; }
+}

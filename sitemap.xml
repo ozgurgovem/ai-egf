@@ -2,6 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://ai-egf.org/en/</loc></url>
   <url><loc>https://ai-egf.org/en/journal/</loc></url>
+  <url><loc>https://ai-egf.org/en/journal/chapter-v/</loc></url>
   <url><loc>https://ai-egf.org/en/story/</loc></url>
   <url><loc>https://ai-egf.org/en/objectives/</loc></url>
   <url><loc>https://ai-egf.org/en/roadmap/</loc></url>
@@ -10,6 +11,7 @@
   <url><loc>https://ai-egf.org/en/community/</loc></url>
   <url><loc>https://ai-egf.org/tr/</loc></url>
   <url><loc>https://ai-egf.org/tr/journal/</loc></url>
+  <url><loc>https://ai-egf.org/tr/journal/chapter-v/</loc></url>
   <url><loc>https://ai-egf.org/tr/story/</loc></url>
   <url><loc>https://ai-egf.org/tr/objectives/</loc></url>
   <url><loc>https://ai-egf.org/tr/roadmap/</loc></url>
